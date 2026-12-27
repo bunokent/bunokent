@@ -1,50 +1,57 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bunokent.bunokent" />
+<br/>
+<h1 align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=32&letterSpacing=2px&duration=3000&pause=1000&center=true&vCenter=true&width=435&lines=Konnichiwa+%F0%9F%91%8B;I+am+Kent+Buno+%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" /></a>
+</h1>
 
-# Kent E. Buno
+<h3 align="center">A passionate programmer 🧑‍💻 from the Philippines</h3>
 
-Full-stack developer · 4th-year IT student at Cebu Technological University · Cebu City, PH
-
-I build web applications that solve real problems. Currently seeking an internship for the second semester of 2027.
-
-**See my work → [bunokent.vercel.app](https://bunokent.vercel.app/)**
-
----
-
-## `./stack`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,php,py,cs&theme=dark" alt="Languages" />
-
-<img src="https://skillicons.dev/icons?i=react,astro,tailwind,vite,html,css&theme=dark" alt="Frontend" />
-
-<img src="https://skillicons.dev/icons?i=laravel,django,net,nodejs&theme=dark" alt="Backend" />
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" alt="Databases" />
-
-<a href="https://reactnative.dev/"><img src="https://img.shields.io/badge/React_Native-1a1b26?style=flat-square&logo=react&logoColor=61DAFB" /></a>
-<a href="https://expo.dev/"><img src="https://img.shields.io/badge/Expo-1a1b26?style=flat-square&logo=expo&logoColor=white" /></a>
 <br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,phpstorm,neovim,postman,linux,docker,firebase,supabase,vercel&theme=dark" alt="Tools" />
+<div align="center">
+ 
+ 🏫 I'm a 4th-year IT student at Cebu Technological University
+ 
+ 🌱 I build full-stack apps with **Laravel**, **React**, **Django**, and **.NET**
 
+🎯 I'm seeking an internship for the second semester of 2027
+
+ </div>
+ 
+<div align="center"> 
+  <a href="mailto:bunokent19@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+  </a>
+  <a href="https://www.linkedin.com/in/kent-buno-632863330/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+  </a>
+  <a href="https://bunokent.vercel.app/" target="_blank">
+     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
+  </a>
 </div>
 
----
-
-## `./stats`
-
+ <hr/>
+ 
+<h2 align="center">🛠️ Languages-Frameworks 🛠️</h2>
+<br/>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bunokent&show_icons=true&hide_border=true&bg_color=1a1b26&title_color=9ece6a&icon_color=9ece6a&text_color=c0caf5" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bunokent&layout=compact&hide_border=true&bg_color=1a1b26&title_color=9ece6a&text_color=c0caf5" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=bunokent&hide_border=true&background=1a1b26&border=30363D&stroke=9ece6a&ring=9ece6a&fire=F44250&currStreakLabel=9ece6a&sideLabels=c0caf5&dates=8f9bb8&currStreakNum=c0caf5&sideNums=c0caf5" alt="GitHub streak" />
+    <img src="https://skillicons.dev/icons?i=ts,js,php,py,cs" /><br>
+    <img src="https://skillicons.dev/icons?i=react,astro,tailwind,vite,html,css" />
+    <img src="https://skillicons.dev/icons?i=laravel,django,net,nodejs" /><br>
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
 </div>
 
+<br/>
+<h2 align="center">⚒️ Tools ⚒️</h2>
+<br/>
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bunokent&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,phpstorm,neovim,postman" /><br>
 </div>
+<hr/>
 
 <div align="center">
-  <sub><code>kent@cebu:~$</code> open to internships and collaborations — <a href="mailto:bunokent19@gmail.com">bunokent19@gmail.com</a></sub>
+  <h2>🔥 My Contributions & Streak 🔥</h2>
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=bunokent&theme=dark" alt="GitHub Streak"/>
+  </a>
 </div>
