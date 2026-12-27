@@ -1,56 +1,70 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bunokent.bunokent" />
-<br/>
+
 <h1 align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=32&letterSpacing=2px&duration=3000&pause=1000&center=true&vCenter=true&width=435&lines=Konnichiwa+%F0%9F%91%8B;I+am+Kent+Buno+%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=9ECE6A&center=true&vCenter=true&width=560&lines=Kent+E.+Buno;full-stack+developer;Cebu+City%2C+Philippines" alt="Typing SVG" /></a>
 </h1>
 
-<h3 align="center">A passionate programmer 🧑‍💻 from Philippines </h3>
+```bash
+kent@cebu:~$ whoami
+Kent E. Buno — 4th-year IT student @ Cebu Technological University
+Bohol roots · boarding in Cebu City · building web applications
 
-<br/>
+kent@cebu:~$ cat now.txt
+[status] seeking a software engineering internship — 2nd sem 2027
+[build ] shipping full-stack apps: Laravel, React, Django, .NET
+[cert  ] Udemy Full-Stack Web Development Bootcamp — 62h completed
 
-<div align="center">
- 
- 🏫 I’m currently a college student
- 
- 🌱 I’m currently learning **Laravel** and **React**
-
-⚡ Fun fact **Programmers spend 90% of their time trying to fix a bug, only to realize it was a missing semicolon!**
-
- </div>
- 
-<div align="center"> 
-  <a href="mailto:bunokent19@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/kent-buno-632863330/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://bunokent.vercel.app/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
-</div>
-
- <hr/>
- 
-<h2 align="center">🛠️ Languages-Frameworks 🛠️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind,javascript,react,laravel" />
-    <img src="https://skillicons.dev/icons?i=postgresql" /><br>
-</div>
-
-<br/>
-<h2 align="center">⚒️ Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=github,neovim,vscode,linux,phpstorm,postman" /><br>
-</div>
-<hr/>
+kent@cebu:~$ ls ~/interests
+rest-apis/  databases/  mobile-apps/  cloud-deploy/  systems-thinking/
+```
 
 <div align="center">
-  <h2>🔥 My Contributions & Streak 🔥</h2>
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=bunokent&theme=dark" alt="GitHub Streak"/>
-  </a>
+  <a href="mailto:bunokent19@gmail.com"><img src="https://img.shields.io/badge/Gmail-1a1b26?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=1a1b26&color=1a1b26" /></a>
+  <a href="https://www.linkedin.com/in/kent-buno-632863330/"><img src="https://img.shields.io/badge/LinkedIn-1a1b26?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=1a1b26&color=1a1b26" /></a>
+  <a href="https://bunokent.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1a1b26?style=flat-square&logo=vercel&logoColor=9ECE6A&labelColor=1a1b26&color=1a1b26" /></a>
 </div>
 
+## `./projects`
+
+- **`Restease`** — ERP platform for St. William Funeral Home: HR, inventory, purchasing, scheduling, case management, role-based analytics. `Laravel 12` `React` `TypeScript` `PostgreSQL` → [frontend](https://github.com/bunokent/restease-frontend/) · [backend](https://github.com/bunokent/restease-backend/)
+- **`KITA`** — school-garden finance ledger for the Gulayan sa Paaralan Program: sales, expenses, reports. `React 19` `.NET 10` `EF Core` `PostgreSQL` → [live](https://kita.bunokent.site) · [frontend](https://github.com/bunokent/kita-frontend) · [backend](https://github.com/bunokent/kita-backend)
+- **`Pawprint`** — lost & found pets platform: QR flyers, interactive map, photo screening. `Django REST` `Redis` `Celery` `React` → [repo](https://github.com/bunokent/pawprint)
+- **`WedSnap`** — wedding photo-sharing mobile companion: invite codes, shared event media. `React Native` `Expo` `Firebase` `Cloudinary` → [repo](https://github.com/psyche-ee/WedSnap)
+- **`Ecoquest`** — environmental conservation game: quizzes, mini-games, zone progression. `React` `TypeScript` → [live](https://ecoquest-vert.vercel.app) · [repo](https://github.com/psyche-ee/ecoquest)
+
+## `~/stack`
+
+<div align="center">
+
+**languages**
+<img src="https://skillicons.dev/icons?i=ts,js,php,py,cs&theme=dark" />
+
+**frontend · data**
+<img src="https://skillicons.dev/icons?i=react,astro,tailwind,vite,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" />
+
+**backend · mobile · cloud**
+<img src="https://skillicons.dev/icons?i=laravel,django,net,nodejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=firebase,supabase,vercel,cloudflare&theme=dark" />
+
+**tools**
+<img src="https://skillicons.dev/icons?i=git,github,vscode,phpstorm,neovim,postman,linux,docker&theme=dark" />
+
+</div>
+
+## `./stats`
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bunokent&show_icons=true&hide_border=true&bg_color=1a1b26&title_color=9ece6a&icon_color=9ece6a&text_color=c0caf5" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bunokent&layout=compact&hide_border=true&bg_color=1a1b26&title_color=9ece6a&text_color=c0caf5" alt="Top languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=bunokent&hide_border=true&background=1a1b26&border=30363D&stroke=9ece6a&ring=9ece6a&fire=F44250&currStreakLabel=9ece6a&sideLabels=c0caf5&dates=8f9bb8&currStreakNum=c0caf5&sideNums=c0caf5" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=bunokent&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies" />
+</div>
+
+<div align="center">
+  <sub><code>kent@cebu:~$</code> open to internships and collaborations — <a href="mailto:bunokent19@gmail.com">bunokent19@gmail.com</a></sub>
+</div>
